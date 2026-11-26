@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**Fuukaza/Fuukaza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Fuukaza 👋
 
-Here are some ideas to get you started:
+Exploring the world of AI, agents, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in understanding how AI systems work,
+how agents interact with tools, and how automation
+can make everyday workflows smarter.
+
+### Currently Exploring
+
+- AI Agents & Agentic Systems
+- AI Tools & Integrations
+- Workflow Automation
+- Open Source Projects
+
+### My Approach
+
+Learn. Experiment. Build. Repeat.
+
+---
+
+*Building my journey in technology, one experiment at a time.*
